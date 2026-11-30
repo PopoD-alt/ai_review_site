@@ -1,5 +1,12 @@
 [
   {
+    "name": "BrainWave40",
+    "description": "Automated discovery: This AI tool helps with productivity tasks efficiently.",
+    "category": "Productivity",
+    "url": "https://example.com/brainwave40",
+    "date_added": "2026-11-30"
+  },
+  {
     "name": "BrainWave69",
     "description": "Automated discovery: This AI tool helps with code tasks efficiently.",
     "category": "Code",
@@ -341,12 +348,5 @@
     "category": "Video",
     "url": "https://example.com/pixelminds0",
     "date_added": "2026-10-12"
-  },
-  {
-    "name": "PixelMinds64",
-    "description": "Automated discovery: This AI tool helps with design tasks efficiently.",
-    "category": "Design",
-    "url": "https://example.com/pixelminds64",
-    "date_added": "2026-10-11"
   }
 ]
