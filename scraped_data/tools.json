@@ -1,5 +1,12 @@
 [
   {
+    "name": "BrainWave9",
+    "description": "Automated discovery: This AI tool helps with code tasks efficiently.",
+    "category": "Code",
+    "url": "https://example.com/brainwave9",
+    "date_added": "2026-12-12"
+  },
+  {
     "name": "Synthetix7",
     "description": "Automated discovery: This AI tool helps with marketing tasks efficiently.",
     "category": "Marketing",
@@ -341,12 +348,5 @@
     "category": "Marketing",
     "url": "https://example.com/copygenius28",
     "date_added": "2026-10-23"
-  },
-  {
-    "name": "CopyGenius92",
-    "description": "Automated discovery: This AI tool helps with code tasks efficiently.",
-    "category": "Code",
-    "url": "https://example.com/copygenius92",
-    "date_added": "2026-10-22"
   }
 ]
