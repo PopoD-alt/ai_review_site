@@ -1,5 +1,12 @@
 [
   {
+    "name": "Synthetix41",
+    "description": "Automated discovery: This AI tool helps with design tasks efficiently.",
+    "category": "Design",
+    "url": "https://example.com/synthetix41",
+    "date_added": "2026-12-25"
+  },
+  {
     "name": "PixelMinds95",
     "description": "Automated discovery: This AI tool helps with design tasks efficiently.",
     "category": "Design",
@@ -341,12 +348,5 @@
     "category": "Marketing",
     "url": "https://example.com/novaflow3",
     "date_added": "2026-11-05"
-  },
-  {
-    "name": "Synthetix38",
-    "description": "Automated discovery: This AI tool helps with design tasks efficiently.",
-    "category": "Design",
-    "url": "https://example.com/synthetix38",
-    "date_added": "2026-11-04"
   }
 ]
