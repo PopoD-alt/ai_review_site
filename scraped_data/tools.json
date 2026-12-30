@@ -1,5 +1,12 @@
 [
   {
+    "name": "PixelMinds27",
+    "description": "Automated discovery: This AI tool helps with code tasks efficiently.",
+    "category": "Code",
+    "url": "https://example.com/pixelminds27",
+    "date_added": "2026-12-30"
+  },
+  {
     "name": "PixelMinds11",
     "description": "Automated discovery: This AI tool helps with writing tasks efficiently.",
     "category": "Writing",
@@ -341,12 +348,5 @@
     "category": "Video",
     "url": "https://example.com/copygenius95",
     "date_added": "2026-11-10"
-  },
-  {
-    "name": "NovaFlow83",
-    "description": "Automated discovery: This AI tool helps with marketing tasks efficiently.",
-    "category": "Marketing",
-    "url": "https://example.com/novaflow83",
-    "date_added": "2026-11-09"
   }
 ]
